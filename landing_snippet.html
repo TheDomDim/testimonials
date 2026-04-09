@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Testimonial section</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #fff; }
+  .section { padding: 5rem 2rem; max-width: 1000px; margin: 0 auto; }
+  .section-eyebrow { font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #6c3fcf; margin-bottom: 12px; }
+  .section-heading { font-size: clamp(22px, 3.5vw, 32px); font-weight: 600; letter-spacing: -0.4px; color: #0f0f0f; margin-bottom: 3rem; max-width: 560px; line-height: 1.3; }
+
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; margin-bottom: 2rem; }
+  .card { border: 1px solid #ebebeb; border-radius: 14px; padding: 1.75rem; display: flex; flex-direction: column; justify-content: space-between; gap: 1.25rem; }
+  .card.featured { background: #f8f7ff; border-color: #ece8ff; }
+  .card-quote { font-size: 15px; line-height: 1.65; color: #1a1a1a; font-style: italic; flex: 1; }
+  .card-footer { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .card-attr { display: flex; align-items: center; gap: 10px; }
+  .attr-logo { width: 32px; height: 32px; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 10px; font-weight: 600; text-align: center; line-height: 1.2; flex-shrink: 0; }
+  .logo-r { background: #1a1a1a; }
+  .logo-sba { background: #1e3a5f; }
+  .attr-text strong { display: block; font-size: 13px; font-weight: 500; color: #1a1a1a; font-style: normal; }
+  .attr-text span { font-size: 12px; color: #888; font-style: normal; }
+  .read-more { font-size: 13px; color: #6c3fcf; font-weight: 500; text-decoration: none; white-space: nowrap; flex-shrink: 0; }
+  .read-more:hover { text-decoration: underline; }
+
+  .stats-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .stat-box { border: 1px solid #ebebeb; border-radius: 10px; padding: 1.25rem 1.5rem; }
+  .stat-n { font-size: 28px; font-weight: 600; color: #0f0f0f; letter-spacing: -1px; line-height: 1; margin-bottom: 6px; }
+  .stat-n em { color: #6c3fcf; font-style: normal; }
+  .stat-l { font-size: 13px; color: #666; line-height: 1.5; }
+
+  @media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+    .stats-row { grid-template-columns: 1fr 1fr; }
+    .stats-row .stat-box:last-child { grid-column: span 2; }
+  }
+</style>
+</head>
+<body>
+
+<div class="section">
+  <p class="section-eyebrow">What customers say</p>
+  <h2 class="section-heading">Used by EU-regulated institutions replacing spreadsheet-based DORA reporting</h2>
+
+  <div class="cards">
+    <div class="card featured">
+      <p class="card-quote">"It removes the risk of losing data or the spreadsheet becoming corrupt. It is a centralised platform which ensures compliance and provides an audit trail — and the gamechanging part is that it provides the formulas and format required by the specific regulator."</p>
+      <div class="card-footer">
+        <div class="card-attr">
+          <div class="attr-logo logo-r">R</div>
+          <div class="attr-text">
+            <strong>Republic.com</strong>
+            <span>EU-regulated financial institution</span>
+          </div>
+        </div>
+        <a class="read-more" href="#">Read story →</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <p class="card-quote">"I had a fear that I'd need to block out my whole week to generate the compliant report. With Copla I managed to do it in a single afternoon."</p>
+      <div class="card-footer">
+        <div class="card-attr">
+          <div class="attr-logo logo-sba">SBA</div>
+          <div class="attr-text">
+            <strong>SBA Competence and Service Center</strong>
+            <span>SBA Group · Lithuania</span>
+          </div>
+        </div>
+        <a class="read-more" href="#">Read story →</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-n"><em>4 days → ½ day</em></div>
+      <div class="stat-l">Reporting time cut at SBA with a growing vendor list</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-n"><em>100%</em></div>
+      <div class="stat-l">Confident keeping the register current year-round</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-n">0</div>
+      <div class="stat-l">Spreadsheets remaining in the reporting workflow</div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
